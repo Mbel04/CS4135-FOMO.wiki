@@ -3,7 +3,6 @@
 ## Route Map
 - /login
 - /register
-- /
 - /posts/:postId
 - /profile
 - /messages
